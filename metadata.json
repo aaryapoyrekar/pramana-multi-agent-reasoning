@@ -1,0 +1,5 @@
+{
+  "name": "Pramāṇa - Multi-Agent Reasoning",
+  "description": "A multi-agent AI reasoning system where five distinct Gemini personas analyze a query to produce an evidence-based, transparent synthesis.",
+  "requestFramePermissions": []
+}
